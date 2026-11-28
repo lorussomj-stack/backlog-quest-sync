@@ -1,13 +1,13 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-11-27T09:23:15+00:00",
+  "fetched_at_utc": "2026-11-28T16:53:43+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
       "GameID": 534,
       "Title": "Metroid: Zero Mission",
       "ConsoleName": "Game Boy Advance",
-      "NumAwarded": 15,
+      "NumAwarded": 16,
       "NumAwardedHardcore": 0,
       "MaxPossible": 55,
       "HighestAwardKind": null,
@@ -116,6 +116,17 @@
   ],
   "recent_achievements_last_7_days": [
     {
+      "Date": "2026-11-27 18:13:26",
+      "GameID": 534,
+      "GameTitle": "Metroid: Zero Mission",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "Ride The Wave",
+      "Description": "Obtain the Wave Beam",
+      "Type": null,
+      "AchievementID": 5778,
+      "HardcoreMode": 0
+    },
+    {
       "Date": "2026-11-26 11:49:29",
       "GameID": 534,
       "GameTitle": "Metroid: Zero Mission",
@@ -168,17 +179,6 @@
       "Description": "Obtain the second Unknown Item",
       "Type": null,
       "AchievementID": 5772,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-11-20 23:47:04",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Kraid's Lair Scanned",
-      "Description": "Download the map data for Kraid's Lair",
-      "Type": null,
-      "AchievementID": 5771,
       "HardcoreMode": 0
     }
   ],
