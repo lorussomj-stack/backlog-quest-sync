@@ -1,6 +1,6 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-03T10:16:26+00:00",
+  "fetched_at_utc": "2026-12-04T17:00:27+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
@@ -157,17 +157,6 @@
       "Description": "Obtain the Wave Beam",
       "Type": null,
       "AchievementID": 5778,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-11-26 11:49:29",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Norfair Scanned",
-      "Description": "Download the map data for Norfair",
-      "Type": null,
-      "AchievementID": 5777,
       "HardcoreMode": 0
     }
   ],
