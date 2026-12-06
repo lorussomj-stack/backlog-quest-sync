@@ -1,6 +1,6 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-05T17:14:20+00:00",
+  "fetched_at_utc": "2026-12-06T17:10:45+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
@@ -114,41 +114,7 @@
       "HighestAwardDate": null
     }
   ],
-  "recent_achievements_last_7_days": [
-    {
-      "Date": "2026-11-29 11:33:26",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "What A Rip Off",
-      "Description": "Obtain the third Unknown Item",
-      "Type": "progression",
-      "AchievementID": 5784,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-11-29 11:24:51",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Ridley's Lair Scanned",
-      "Description": "Download the map data for Ridley's Lair",
-      "Type": null,
-      "AchievementID": 5782,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-11-29 11:19:33",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Super Weapon",
-      "Description": "Obtain Super Missiles",
-      "Type": null,
-      "AchievementID": 5780,
-      "HardcoreMode": 0
-    }
-  ],
+  "recent_achievements_last_7_days": [],
   "pokemon_tcg_gbc": {
     "id": 727,
     "title": "Pokémon Trading Card Game",
