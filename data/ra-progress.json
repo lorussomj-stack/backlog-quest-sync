@@ -1,13 +1,13 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-06T17:10:45+00:00",
+  "fetched_at_utc": "2026-12-07T21:54:41+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
       "GameID": 534,
       "Title": "Metroid: Zero Mission",
       "ConsoleName": "Game Boy Advance",
-      "NumAwarded": 19,
+      "NumAwarded": 20,
       "NumAwardedHardcore": 0,
       "MaxPossible": 55,
       "HighestAwardKind": null,
@@ -114,7 +114,19 @@
       "HighestAwardDate": null
     }
   ],
-  "recent_achievements_last_7_days": [],
+  "recent_achievements_last_7_days": [
+    {
+      "Date": "2026-12-07 00:23:04",
+      "GameID": 534,
+      "GameTitle": "Metroid: Zero Mission",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "SPEEN",
+      "Description": "Obtain the Screw Attack",
+      "Type": null,
+      "AchievementID": 5785,
+      "HardcoreMode": 0
+    }
+  ],
   "pokemon_tcg_gbc": {
     "id": 727,
     "title": "Pokémon Trading Card Game",
