@@ -1,17 +1,27 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-13T23:48:26+00:00",
+  "fetched_at_utc": "2026-12-15T05:09:34+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
+    {
+      "GameID": 800,
+      "Title": "Wario Land 4",
+      "ConsoleName": "Game Boy Advance",
+      "NumAwarded": 3,
+      "NumAwardedHardcore": 0,
+      "MaxPossible": 66,
+      "HighestAwardKind": null,
+      "HighestAwardDate": null
+    },
     {
       "GameID": 534,
       "Title": "Metroid: Zero Mission",
       "ConsoleName": "Game Boy Advance",
-      "NumAwarded": 23,
+      "NumAwarded": 24,
       "NumAwardedHardcore": 0,
       "MaxPossible": 55,
-      "HighestAwardKind": null,
-      "HighestAwardDate": null
+      "HighestAwardKind": "beaten-softcore",
+      "HighestAwardDate": "2026-12-14T02:18:59+00:00"
     },
     {
       "GameID": 727,
@@ -116,6 +126,50 @@
   ],
   "recent_achievements_last_7_days": [
     {
+      "Date": "2026-12-14 21:39:32",
+      "GameID": 800,
+      "GameTitle": "Wario Land 4",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "Tropics of Conversation",
+      "Description": "Beat Palm Tree Paradise and collect all gem pieces",
+      "Type": "progression",
+      "AchievementID": 9994,
+      "HardcoreMode": 0
+    },
+    {
+      "Date": "2026-12-14 21:34:45",
+      "GameID": 800,
+      "GameTitle": "Wario Land 4",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "Ending the Entry Passage",
+      "Description": "Defeat Spoiled Rotten",
+      "Type": "progression",
+      "AchievementID": 9993,
+      "HardcoreMode": 0
+    },
+    {
+      "Date": "2026-12-14 02:59:27",
+      "GameID": 800,
+      "GameTitle": "Wario Land 4",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "Treasure Hunting 101",
+      "Description": "Beat the Hall Of Hieroglyphs and collect all gem pieces",
+      "Type": "progression",
+      "AchievementID": 9992,
+      "HardcoreMode": 0
+    },
+    {
+      "Date": "2026-12-14 02:18:59",
+      "GameID": 534,
+      "GameTitle": "Metroid: Zero Mission",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "Mission Complete",
+      "Description": "Complete the mission on any difficulty",
+      "Type": "win_condition",
+      "AchievementID": 5798,
+      "HardcoreMode": 0
+    },
+    {
       "Date": "2026-12-13 00:30:11",
       "GameID": 534,
       "GameTitle": "Metroid: Zero Mission",
@@ -146,17 +200,6 @@
       "Description": "Download the map data for Chozodia",
       "Type": null,
       "AchievementID": 5786,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-12-07 00:23:04",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "SPEEN",
-      "Description": "Obtain the Screw Attack",
-      "Type": null,
-      "AchievementID": 5785,
       "HardcoreMode": 0
     }
   ],
