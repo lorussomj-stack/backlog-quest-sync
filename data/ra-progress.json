@@ -1,13 +1,13 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-18T15:01:35+00:00",
+  "fetched_at_utc": "2026-12-19T14:11:56+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
       "GameID": 800,
       "Title": "Wario Land 4",
       "ConsoleName": "Game Boy Advance",
-      "NumAwarded": 3,
+      "NumAwarded": 4,
       "NumAwardedHardcore": 0,
       "MaxPossible": 66,
       "HighestAwardKind": null,
@@ -125,6 +125,17 @@
     }
   ],
   "recent_achievements_last_7_days": [
+    {
+      "Date": "2026-12-19 00:43:04",
+      "GameID": 800,
+      "GameTitle": "Wario Land 4",
+      "ConsoleName": "Game Boy Advance",
+      "Title": "Talk of the Ghost Town",
+      "Description": "Beat Crescent Moon Village and collect all gem pieces",
+      "Type": "progression",
+      "AchievementID": 10009,
+      "HardcoreMode": 0
+    },
     {
       "Date": "2026-12-14 21:39:32",
       "GameID": 800,
