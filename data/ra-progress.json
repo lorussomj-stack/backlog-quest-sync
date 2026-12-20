@@ -1,6 +1,6 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-19T14:11:56+00:00",
+  "fetched_at_utc": "2026-12-20T14:33:15+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
@@ -178,28 +178,6 @@
       "Description": "Complete the mission on any difficulty",
       "Type": "win_condition",
       "AchievementID": 5798,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-12-13 00:30:11",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "You Dropped A Bomb On Me",
-      "Description": "Obtain Power Bombs",
-      "Type": null,
-      "AchievementID": 5791,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-12-13 00:14:16",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Full Power",
-      "Description": "Obtain your fully powered suit",
-      "Type": "progression",
-      "AchievementID": 5790,
       "HardcoreMode": 0
     }
   ],
