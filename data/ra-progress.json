@@ -1,6 +1,6 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-20T14:33:15+00:00",
+  "fetched_at_utc": "2026-12-21T17:55:46+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
@@ -156,28 +156,6 @@
       "Description": "Defeat Spoiled Rotten",
       "Type": "progression",
       "AchievementID": 9993,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-12-14 02:59:27",
-      "GameID": 800,
-      "GameTitle": "Wario Land 4",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Treasure Hunting 101",
-      "Description": "Beat the Hall Of Hieroglyphs and collect all gem pieces",
-      "Type": "progression",
-      "AchievementID": 9992,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-12-14 02:18:59",
-      "GameID": 534,
-      "GameTitle": "Metroid: Zero Mission",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Mission Complete",
-      "Description": "Complete the mission on any difficulty",
-      "Type": "win_condition",
-      "AchievementID": 5798,
       "HardcoreMode": 0
     }
   ],
