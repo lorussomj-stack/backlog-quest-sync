@@ -1,6 +1,6 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-25T15:44:13+00:00",
+  "fetched_at_utc": "2026-12-26T14:54:40+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
@@ -145,17 +145,6 @@
       "Description": "Beat Arabian Night and collect all gem pieces",
       "Type": "progression",
       "AchievementID": 10010,
-      "HardcoreMode": 0
-    },
-    {
-      "Date": "2026-12-19 00:43:04",
-      "GameID": 800,
-      "GameTitle": "Wario Land 4",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Talk of the Ghost Town",
-      "Description": "Beat Crescent Moon Village and collect all gem pieces",
-      "Type": "progression",
-      "AchievementID": 10009,
       "HardcoreMode": 0
     }
   ],
