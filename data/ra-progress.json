@@ -1,6 +1,6 @@
 {
   "username": "metsmjl",
-  "fetched_at_utc": "2026-12-31T16:25:36+00:00",
+  "fetched_at_utc": "2027-01-01T16:42:19+00:00",
   "source": "RetroAchievements Web API",
   "all_games": [
     {
@@ -124,19 +124,7 @@
       "HighestAwardDate": null
     }
   ],
-  "recent_achievements_last_7_days": [
-    {
-      "Date": "2026-12-25 03:15:33",
-      "GameID": 800,
-      "GameTitle": "Wario Land 4",
-      "ConsoleName": "Game Boy Advance",
-      "Title": "Crazy Crazy Warios",
-      "Description": "Escape Arabian Night within 35 seconds or less on Normal or Hard difficulty",
-      "Type": null,
-      "AchievementID": 162530,
-      "HardcoreMode": 0
-    }
-  ],
+  "recent_achievements_last_7_days": [],
   "pokemon_tcg_gbc": {
     "id": 727,
     "title": "Pokémon Trading Card Game",
